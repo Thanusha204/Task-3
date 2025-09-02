@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karnataka Tourist Guide</title>
+    
+    <link rel="stylesheet" href="task 3.css">
+</head>
+<body>
+
+    <header>
+        <h1>Discover Karnataka</h1>
+        <p>A land of diverse landscapes and rich heritage</p>
+    </header>
+
+    <main>
+        <section class="place-card">
+            <img src="C:\Users\Thanusha M\OneDrive\Pictures\Mysore_Palace_gate.jpg" alt="Mysore Palace">
+            <div class="card-content">
+                <h2>Mysore</h2>
+                <p>The "City of Palaces," Mysore is a cultural hub known for its royal heritage, intricate architecture, and vibrant festivals.</p>
+            </div>
+        </section>
+        <section class="place-card">
+            <img src="C:\Users\Thanusha M\OneDrive\Pictures\StoneChariotHampi.jpg" alt="Hampi Ruins">
+            <div class="card-content">
+                <h2>Hampi</h2>
+                <p>A UNESCO World Heritage Site, Hampi is a historical treasure trove of ancient ruins and temples, set amidst a surreal landscape of giant boulders.</p>
+            </div>
+        </section>
+        <section class="place-card">
+            <img src="C:\Users\Thanusha M\OneDrive\Pictures\Coorg.jpeg" alt="Coorg Hills">
+            <div class="card-content">
+                <h2>Coorg</h2>
+                <p>Known as the "Scotland of India," Coorg is a picturesque hill station famous for its coffee plantations, misty mountains, and lush greenery.</p>
+            </div>
+        </section>
+        <section class="place-card">
+            <img src="C:\Users\Thanusha M\OneDrive\Pictures\om-beach-gokarna-karnataka-city-ff.jfif" alt="Gokarna Beach">
+            <div class="card-content">
+                <h2>Gokarna</h2>
+                <p>A pilgrimage town and a beach lover's paradise, Gokarna offers pristine beaches and a tranquil atmosphere away from the crowds.</p>
+            </div>
+        </section>
+    </main>
+
+    <div class="quiz-container">
+        <h1>Guess the Karnataka Tourist Place!</h1>
+        <div id="question-container">
+            <h2 id="question-text"></h2>
+            <div id="answer-buttons" class="btn-grid">
+            </div>
+        </div>
+        <div id="result-container" style="display: none;">
+            <h2>Quiz Complete!</h2>
+            <p id="final-score"></p>
+            <button id="restart-quiz-btn">Restart Quiz</button>
+        </div>
+    </div>
+
+    <div class="api-container">
+        <h1>Tourist Spot of the Day</h1>
+        <div id="info-card">
+            <h2 id="place-name"></h2>
+            <p id="place-description"></p>
+           
+        </div>
+        <button id="fetch-btn">Show another place</button>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Karnataka Tourism Guide</p>
+    </footer>
+
+    <script src="task 3.js"></script>
+
+</body>
+</html>
